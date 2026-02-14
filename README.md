@@ -3,7 +3,8 @@
 A local, privacy‑focused mental health support chatbot for students.  
 The backend runs a large language model (LLM) entirely on your machine via **LM Studio**, and the frontend provides a modern, responsive chat interface with conversation history and Markdown‑formatted responses.
 
-![Screenshot from 2026-02-14 17-54-59.png](../assets/Screenshot_from_2026-02-14_17-54-59_1771078310330_0.png) 
+<img width="1365" height="663" alt="Screenshot from 2026-02-14 17-54-59" src="https://github.com/user-attachments/assets/60e71411-1c21-45da-bcf2-1a7250918d41" />
+
 
 ---
 - ## ✨ Features
