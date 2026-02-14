@@ -1,0 +1,55 @@
+<!-- frontend/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyBuddy Chatbot</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Markdown & sanitizer -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/2.4.0/purify.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-wrapper fade-in-up">
+    <!-- Sidebar -->
+    <aside class="sidebar glass">
+      <div class="sidebar-header">
+        <h2><i class="fas fa-history"></i> Chat History</h2>
+        <button id="new-chat-btn" class="new-chat-btn" title="New Chat">
+          <i class="fas fa-plus-circle"></i>
+        </button>
+      </div>
+      <div id="history-list" class="history-list">
+        <!-- Populated by JavaScript -->
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="main-chat">
+      <div class="header glass">
+        <div class="logo-container">
+          <img src="logo.jpg" alt="logo" id="bot-logo" class="pulse">
+        </div>
+        <h1>Mental Health Chatbot</h1>
+      </div>
+
+      <div id="chat-window" class="glass">
+        <div id="typing-indicator" class="typing hidden">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="input-box glass">
+        <input type="text" id="user-input" placeholder="Type your message..." autofocus>
+        <button id="send-btn"><i class="fas fa-paper-plane"></i> Send</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
